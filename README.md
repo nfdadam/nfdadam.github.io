@@ -22,3 +22,6 @@ Create a production build with `npm run build`. The site is configured for the
 `nfdadam.github.io` GitHub Pages domain.
 
 Only publish content and media that you have permission to share.
+
+
+ECOSYSTEM recommends learning all languages and starters.
